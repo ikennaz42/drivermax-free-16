@@ -62,3 +62,4 @@ Turn on the scheduled scan and let the offline driver backup run before the firs
 Drivermax Free 16 is a product of its respective vendor, and Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company. Feature availability may differ between versions.
 
 <!-- m:20c05dc498 -->
+
